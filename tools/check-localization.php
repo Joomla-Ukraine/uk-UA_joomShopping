@@ -84,9 +84,9 @@ printf("JoomShopping %s (en-GB -> uk-UA)\n", trim((string) $manifest->version));
 
 $pairs = [
     'site/language/en-GB/en-GB.com_jshopping.ini' =>
-        'components/com_jshopping/language/uk-UA/uk-UA.com_jshopping.ini',
+        'components/com_jshopping/language/uk-UA/com_jshopping.ini',
     'admin/language/en-GB/en-GB.com_jshopping.ini' =>
-        'administrator/components/com_jshopping/language/uk-UA/uk-UA.com_jshopping.ini',
+        'administrator/components/com_jshopping/language/uk-UA/com_jshopping.ini',
     'admin/language/en-GB.com_jshopping.sys.ini' =>
         'administrator/language/uk-UA/uk-UA.com_jshopping.sys.ini',
     'admin/language/en-GB/en-GB.com_jshopping_help.ini' =>
